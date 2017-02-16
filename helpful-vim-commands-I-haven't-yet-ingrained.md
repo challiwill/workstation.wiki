@@ -1,4 +1,4 @@
-``` sh
+```
 [LINE NUMBER] G // go to line number
 Ctrl-G // display position in file
 
