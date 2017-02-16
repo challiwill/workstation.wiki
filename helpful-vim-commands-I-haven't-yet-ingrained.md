@@ -1,3 +1,4 @@
+``` sh
 [LINE NUMBER] G // go to line number
 Ctrl-G // display position in file
 
@@ -23,3 +24,4 @@ $ // jump to end of line
 :set ic/noic // ignore case
 :set is/nois // partial match
 /query\c // ignore case in only one search
+```
